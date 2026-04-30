@@ -1,0 +1,87 @@
+{
+  "title": "한국·미국 증시 시황 리포트",
+  "subtitle": "주도 종목·테마 중심 분석",
+  "asOfDate": "2026-05-01",
+  "summary": "한국 시장은 AI 데이터센터 인프라(전력기기) 외 전 섹터 약세, 미국 시장은 빅테크 클라우드 실적이 유가·금리 상승 부담을 일부 상쇄하며 버티는 그림. 공통 변수는 이란발 유가 급등과 Fed의 매파적 전환 신호.",
+  "korea": {
+    "indices": [
+      { "name": "코스피", "close": "6,598.87", "change": "▼ 1.38%", "note": "장중 6,750.27 사상 최고" },
+      { "name": "코스닥", "close": "1,192.35", "change": "▼ 2.29%", "note": "1,200선 5거래일 만에 반납" },
+      { "name": "원/달러", "close": "1,483.3원", "change": "▲ 4.3원", "note": "외국인 3거래일 연속 순매도" }
+    ],
+    "themes": [
+      {
+        "name": "전력기기 — 압도적 강세",
+        "narrative": "중동 리스크 속에서도 AI 데이터센터향 수요로 차별화. 북미 변압기 공급 계약 호재.",
+        "stocks": [
+          { "name": "산일전기", "change": "+20.36%", "note": "북미 데이터센터 변압기 계약" },
+          { "name": "가온전선", "change": "+11.29%" },
+          { "name": "대한전선", "change": "+9.96%" }
+        ]
+      },
+      {
+        "name": "두산 — 차원이 다른 실적",
+        "narrative": "1Q 매출 5조 603억, 영업이익 3,408억. 전자BG 영업이익률 30% 역대 최대.",
+        "stocks": [
+          { "name": "두산", "change": "—", "note": "DS·하나증권 목표주가 240/242만원 상향" }
+        ]
+      }
+    ],
+    "weakSectors": [
+      "건설주: GS건설 -8.75%, 대우건설 -5.15%, 현대건설 -4.03% (중동 재건 기대 약화)",
+      "자동차: 현대차 -4.50%, 기아 -3.25%",
+      "2차전지: LG엔솔 -2.64%, 에코프로 -4.38%, 에코프로비엠 -3.06%",
+      "반도체: 삼성전자 -2.43%, SK하이닉스 -0.54%",
+      "코스닥 바이오: 삼천당제약 -6.21%, 리가켐바이오 -5.71%, HLB -3.49%"
+    ]
+  },
+  "us": {
+    "indices": [
+      { "name": "다우존스", "close": "48,861.81", "change": "▼ 0.57%", "note": "4/30 +0.78% 반등 출발" },
+      { "name": "S&P 500", "close": "7,135.95", "change": "▼ 0.04%", "note": "4/30 +0.23%" },
+      { "name": "나스닥", "close": "강보합", "change": "+0.04%", "note": "4/30 상승" },
+      { "name": "SOX", "close": "—", "change": "▲ 2.35%", "note": "AI 신뢰 회복 견인" }
+    ],
+    "bigtech": [
+      { "name": "Microsoft", "revenue": "$828.9억 (+18%)", "eps": "$4.27", "cloud": "Azure +40%" },
+      { "name": "Meta", "revenue": "$563.1억 (+33%)", "eps": "$7.31", "cloud": "자본지출 가이던스 상향" },
+      { "name": "Alphabet", "revenue": "$1,099억 (+22%)", "eps": "$5.11", "cloud": "구글클라우드 +63%" },
+      { "name": "Amazon", "revenue": "$1,815.2억 (+17%)", "eps": "$2.78", "cloud": "AWS +28%" }
+    ],
+    "themes": [
+      {
+        "name": "반도체 부활 — AI 신뢰 회복",
+        "narrative": "시게이트 EPS +115%, NXP 가이던스 상향으로 우려 해소.",
+        "stocks": [
+          { "name": "Intel", "change": "+12.1%" },
+          { "name": "AMD", "change": "+4.30%" },
+          { "name": "Qualcomm", "change": "+4.0%" },
+          { "name": "Micron", "change": "+2.81%" }
+        ]
+      },
+      {
+        "name": "에너지 — 유가 폭등",
+        "narrative": "트럼프 이란 장기 봉쇄 지시 보도, 브렌트 $120 근접.",
+        "stocks": [
+          { "name": "ExxonMobil", "change": "+2.73%" },
+          { "name": "Chevron", "change": "+2.05%" }
+        ]
+      }
+    ]
+  },
+  "macro": [
+    "브렌트유 +6.1% → $118.03 (장중 $120, 2022년 6월 이후 최고)",
+    "WTI +6.95% → $106.88",
+    "FOMC 동결, 반대표 4표 — 1992년 이후 34년 만 최다",
+    "파월 의장: 5/15 임기 종료 후에도 이사직 유지 → 워시 차기 의장과 \"불편한 동거\"",
+    "올해 금리 인상 가능성 0% → 11%로 상승"
+  ],
+  "sources": [
+    { "label": "한국경제 메인", "url": "https://www.hankyung.com/" },
+    { "label": "코스닥 마감 — econonews", "url": "http://www.econonews.co.kr/news/articleView.html?idxno=437222" },
+    { "label": "코스피 사상 최고가 후 하락 — 비즈니스포스트", "url": "https://www.businesspost.co.kr/BP?command=article_view&num=436972" },
+    { "label": "미 증시 4/30 출발 — 조선비즈", "url": "https://n.news.naver.com/mnews/article/366/0001161291?sid=104" },
+    { "label": "기술기업 실적과 미 증시 — VOA코리아", "url": "https://www.voakorea.com/a/solid-tech-earnings-spur-us-stock-futures-us-iran-conflict-concerns-propel-global-oil-prices-higher-043026/8145113.html" },
+    { "label": "광통신주 급락 — 국민일보", "url": "https://n.news.naver.com/mnews/article/005/0001846488?sid=101" }
+  ]
+}

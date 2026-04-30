@@ -1,0 +1,9 @@
+{
+  "name": "market-research",
+  "version": "1.0.0",
+  "description": "한국·미국 증시 시황을 한국경제(Claude for Chrome)와 네이버 뉴스(Naver MCP) 두 채널에서 병렬 수집하고 docx 리포트로 패키징하는 플러그인",
+  "author": {
+    "name": "Cowork User"
+  },
+  "keywords": ["stock", "market", "kospi", "nasdaq", "research", "report"]
+}
